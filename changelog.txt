@@ -1,4 +1,0 @@
-Changes since 2.1.8..
-
-* 3e5f51a 2026-10-13 15:22:33 -0700 -  (HEAD -> master, tag: 2.1.8, origin/master, origin/HEAD) Merge branch '120105' <opussf>
-* f149ce3 2026-10-13 15:22:09 -0700 -  GetItemInfo moved. <opussf>

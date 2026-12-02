@@ -1,8 +1,8 @@
 ## Title: HearthStone
-## Interface: 120105
-## Notes: HearthStone (v2.1.8)
+## Interface: 120107
+## Notes: HearthStone (v2.1.9)
 ## Author: opussf
-## Version: 2.1.8
+## Version: 2.1.9
 ## IconTexture: Interface/Icons/inv_misc_rune_01
 ## Description: Allows building a Hearthstone macro with random stones
 ## Description-deDE: Ermöglicht das Erstellen eines Hearthstone-Makros mit zufälligen Steinen.
@@ -23,13 +23,14 @@
 ## Category-ruRU: Коллекции отряда
 ## SavedVariables: HS_settings HS_log
 ## SavedVariablesPerCharacter:
-localization_core.lua
-localization_de.lua
-localization_es.lua
-localization_fr.lua
-localization_it.lua
-localization_pt.lua
-localization_ru.lua
+
+localization/core.lua
+localization/de.lua
+localization/es.lua
+localization/fr.lua
+localization/it.lua
+localization/pt.lua
+localization/ru.lua
 
 HearthStone.lua
 HearthStoneUI.lua
